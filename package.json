@@ -1,0 +1,14 @@
+{
+  "name": "react-gen-folder-structure",
+  "version": "1.0.3",
+  "bin": {
+    "react-gen-folder-structure": "./bin/index.js"
+  },
+  "keywords": [
+    "react",
+    "folder-structure",
+    "cli",
+    "generator"
+  ],
+  "dependencies": {}
+}
